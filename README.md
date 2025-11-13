@@ -4,7 +4,7 @@ Git &amp; GitHub - Explorando Colaboração e Markdown
 
 # 👒 Projeto Landing Page - One Piece
 
-Este projeto é uma página web (Landing Page) dedicada ao universo do anime e mangá **One Piece**. O objetivo é criar uma página de apresentação simples e atrativa para fãs da série, utilizando HTML e CSS.
+Este projeto é uma página web (Landing Page) dedicada ao universo do anime e mangá **One Piece**. O objetivo é criar uma página de apresentação simples e atrativa para fãs da série, utilizando HTML, CSS e JS.
 
 ---
 
