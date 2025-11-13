@@ -25,6 +25,13 @@ Este projeto foi construído (ou será construído) utilizando as tecnologias b�
 
 * **HTML5:** Para a estrutura semântica da página.
 * **CSS3:** Para a estilização, cores e layout.
+* **JS:** Para efeitos da pagina.
+
+## 👒 Personagens Principais
+
+* Monkey D. Luffy
+* Roronoa Zoro
+* Nami
 
 ## 🔧 Como Visualizar o Projeto
 
